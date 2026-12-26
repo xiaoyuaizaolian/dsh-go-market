@@ -1,0 +1,27 @@
+{
+  "name": "dsh-android-root-shell",
+  "version": "2.0.0",
+  "title": {
+    "zh": "Android Root 通道",
+    "en": "Android Root Channel"
+  },
+  "summary": {
+    "zh": "为 DSH 提供经过强制审查的 Android root 命令通道，支持 rootd、AI 审查、风险卡片、支付保护和审计。",
+    "en": "A reviewed Android root command channel for DSH, with rootd, AI review, risk cards, payment protection, and auditing."
+  },
+  "category": "tools",
+  "tags": [
+    "android",
+    "dev"
+  ],
+  "keywords": [
+    "android",
+    "root",
+    "shizuku",
+    "kernel",
+    "su",
+    "dsh-go"
+  ],
+  "screenshots": [],
+  "homepage": "https://github.com/ajajdgsjajwf-wq/dsh-android-root-shell"
+}
