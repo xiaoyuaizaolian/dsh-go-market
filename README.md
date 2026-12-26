@@ -1,3 +1,5 @@
+> 出品：岚屿工作室（Lanyu Studio）
+
 # DSH Go 官方插件市场（dsh-go-market）
 
 本仓库是 [DSH Go](https://github.com/ccch1mneyyy/dsh-Go) 官方插件市场目录（`ccch1mneyyy/dsh-go-market`），只维护**锁定精确版本**的插件清单与可复现的静态检查结果，不托管或执行插件代码。
